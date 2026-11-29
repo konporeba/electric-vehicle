@@ -96,8 +96,3 @@ To view the results without running any code, open **`Inspecting Electric Vehicl
 - Calculate the **EVs-per-public-port ratio** over time to measure charging pressure.
 - Add state-level data to find regional infrastructure gaps.
 - Extend sales data beyond 2019 and forecast port demand.
-
-## 👤 Author
-
-**Konrad Poręba**: Factory Digitalization & Automation Leader · BI & Data Analytics
-🔗 [GitHub](https://github.com/konporeba)
